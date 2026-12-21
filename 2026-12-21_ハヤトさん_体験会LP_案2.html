@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>選ばれ続けるコーチ・コンサルタントの共通点（案2）｜田村ハヤト</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:        #F7F2EA;
+  --bg-warm:   #F0E9DC;
+  --bg-off:    #FDFAF5;
+  --bg-dark:   #1A2744;
+  --text:      #1A150F;
+  --text-sub:  #46392C;
+  --text-mute: #7A6E62;
+  --gold:      #9E7F45;
+  --rule:      rgba(158,127,69,.2);
+  --serif:     'Noto Serif JP', serif;
+  --sans:      'Noto Sans JP', sans-serif;
+  --hand:      'Caveat', cursive;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{background:var(--bg);color:var(--text);font-family:var(--serif);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+
+.wrap      {max-width:1080px;margin:0 auto;padding:0 52px;}
+.wrap--mid {max-width:960px;margin:0 auto;padding:0 52px;}
+.wrap--slim{max-width:720px;margin:0 auto;padding:0 52px;}
+
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,3.5vw,2.5rem);letter-spacing:.07em;line-height:1.55;color:var(--text);}
+h3{font-family:var(--serif);font-weight:400;font-size:1.25rem;letter-spacing:.05em;line-height:1.65;color:var(--text);}
+p{font-family:var(--serif);font-weight:300;font-size:1.2rem;line-height:2.3;letter-spacing:.03em;color:var(--text-sub);}
+.eyebrow{font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;display:block;}
+
+/* DIVIDER */
+.divider{display:flex;align-items:center;justify-content:center;gap:16px;}
+.divider__line{flex:1;height:1px;background:var(--rule);max-width:200px;}
+.divider__diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);opacity:.5;flex-shrink:0;}
+.section-divider{padding:40px 0;background:var(--bg);}
+.section-divider--warm{background:var(--bg-warm);}
+.section-divider--off{background:var(--bg-off);}
+
+/* HERO */
+.hero{background:linear-gradient(180deg,var(--bg-off),var(--bg));border-bottom:1px solid var(--rule);}
+.hero__inner{max-width:1080px;margin:0 auto;padding:0 52px;display:flex;align-items:flex-end;gap:56px;}
+.hero__text{flex:1;padding:88px 0 72px;}
+.hero__label{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.18em;color:var(--gold);display:block;margin-bottom:30px;line-height:1.9;}
+.hero__title{font-family:var(--serif);font-weight:500;font-size:clamp(1.6rem,3.1vw,2.3rem);line-height:1.7;letter-spacing:.08em;color:var(--text);margin-bottom:26px;}
+.hero__rule{width:56px;height:1px;background:var(--gold);opacity:.6;margin-bottom:26px;}
+.hero__sub{font-family:var(--serif);font-weight:300;font-size:clamp(1rem,1.8vw,1.25rem);letter-spacing:.08em;line-height:2;color:var(--text-sub);margin-bottom:40px;}
+.hero__meta{font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.22em;color:var(--text-mute);}
+.hero__photo{flex:0 0 36%;line-height:0;align-self:flex-end;}
+.hero__photo img{width:100%;height:auto;display:block;}
+@media(max-width:860px){
+  .hero__inner{flex-direction:column;align-items:center;gap:0;padding:0 32px;}
+  .hero__text{padding:60px 0 44px;text-align:center;}
+  .hero__rule{margin-left:auto;margin-right:auto;}
+  .hero__photo{flex:none;width:min(320px,72%);}
+}
+
+/* FV BODY */
+.fv-body{padding:80px 0 100px;background:var(--bg);}
+.fv-body__inner{max-width:760px;margin:0 auto;padding:0 52px;text-align:center;}
+.fv-body__main{font-family:var(--serif);font-weight:400;font-size:clamp(1.1rem,2.5vw,1.4rem);letter-spacing:.1em;line-height:2;color:var(--text);margin-bottom:48px;}
+.fv-body__dates{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:12px;}
+.fv-body__date{padding:18px 32px;border:1px solid var(--rule);}
+.fv-body__date .d{font-family:var(--serif);font-weight:400;font-size:1.05rem;letter-spacing:.06em;color:var(--text);margin-bottom:4px;}
+.fv-body__date .t{font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.1em;color:var(--text-mute);}
+.fv-body__free{font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.2em;color:var(--text-mute);margin:16px 0 36px;}
+.btn{display:inline-block;font-family:var(--sans);font-size:14px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#9E7F45,#C4A265,#9E7F45);padding:18px 56px;border:none;box-shadow:0 4px 20px rgba(158,127,69,.35);transition:opacity .22s,transform .22s;}
+.btn:hover{opacity:.85;transform:translateY(-1px);}
+
+/* STATEMENT */
+.statement{padding:120px 0;background:var(--bg);border-top:1px solid var(--rule);}
+.statement__body h2{font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:300;line-height:1.85;letter-spacing:.1em;margin-bottom:32px;}
+.statement__body p{font-size:1.08rem;line-height:2.3;}
+
+/* SECTION */
+.section{padding:120px 0;}
+.section--warm{background:var(--bg-warm);}
+.section--off{background:var(--bg-off);}
+.section--dark{background:var(--bg-dark);}
+.section__header{margin-bottom:72px;}
+.section__header .eyebrow{margin-bottom:20px;}
+
+/* PAIN with checkbox */
+.pain__item{display:flex;align-items:flex-start;gap:16px;padding:22px 0;border-bottom:1px solid var(--rule);}
+.pain__item:first-child{border-top:1px solid var(--rule);}
+.pain__check{flex-shrink:0;width:20px;height:20px;border:1.5px solid var(--gold);border-radius:3px;display:flex;align-items:center;justify-content:center;margin-top:4px;}
+.pain__check::after{content:'✓';font-size:12px;color:var(--gold);font-weight:500;}
+.pain__item p{font-size:1.05rem;line-height:1.9;}
+
+/* PAIN GRID */
+.pain__grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+.pain__photo{width:100%;aspect-ratio:3/4;background:var(--bg-warm);overflow:hidden;position:relative;}
+.pain__photo img{width:100%;height:100%;object-fit:cover;}
+.pain__photo .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--text-mute);opacity:.4;}
+.pain__note{margin-top:56px;padding:40px 0 0;border-top:2px solid rgba(158,127,69,.35);max-width:640px;}
+.pain__note p{font-size:1.05rem;line-height:2.3;}
+.pain__note strong{color:var(--text);font-weight:500;}
+
+/* RECOMMEND with bulb */
+.recommend__list{border-top:1px solid var(--rule);}
+.recommend__item{display:flex;align-items:flex-start;gap:20px;padding:24px 0;border-bottom:1px solid var(--rule);}
+.recommend__icon{flex-shrink:0;font-size:1.2rem;margin-top:2px;line-height:1;}
+.recommend__item p{font-size:1.02rem;line-height:1.85;}
+
+/* WANT */
+.want__grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--rule);}
+.want__item{background:var(--bg-off);padding:48px 44px;}
+.want__item--dark{background:var(--bg-dark);}
+.want__label{font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:var(--gold);margin-bottom:20px;text-transform:uppercase;display:block;}
+.want__item h3{font-size:1.05rem;font-weight:400;line-height:1.85;color:var(--text);}
+.want__item--dark h3{color:#F0E9DC;font-weight:300;}
+.want__item--dark .want__label{color:rgba(158,127,69,.75);}
+
+/* CAUSES */
+.causes__lead{max-width:580px;margin-bottom:64px;}
+.causes__lead p{font-size:1.08rem;line-height:2.25;}
+.causes__note{max-width:640px;padding:40px 0 0;border-top:2px solid rgba(158,127,69,.35);}
+.causes__note p{font-size:1.05rem;line-height:2.3;}
+.causes__note strong{color:var(--text);font-weight:500;}
+
+/* SOLUTION */
+.solution__grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--rule);}
+.solution__item{background:var(--bg-off);padding:48px 44px;}
+.solution__item-num{font-family:var(--sans);font-size:10px;font-weight:400;letter-spacing:.2em;color:var(--gold);margin-bottom:16px;display:block;text-transform:uppercase;}
+.solution__item-title{font-family:var(--serif);font-weight:400;font-size:1.12rem;letter-spacing:.05em;line-height:1.65;color:var(--text);margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--rule);}
+.solution__item p{font-size:1.02rem;line-height:2.2;}
+
+/* LIVE */
+.live__grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.live__image{aspect-ratio:4/5;background:rgba(255,255,255,.05);position:relative;overflow:hidden;}
+.live__image .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.3);}
+.live__item{padding:36px 0;border-bottom:1px solid rgba(255,255,255,.15);}
+.live__item:first-child{border-top:1px solid rgba(255,255,255,.15);}
+.live__item h3{color:#F0E9DC;font-weight:300;font-size:1.1rem;margin-bottom:14px;}
+.live__item p{color:rgba(240,233,220,.6);font-size:1rem;line-height:2.15;}
+.section--dark .section__header h2{color:#F0E9DC;font-weight:300;}
+.section--dark .section__header .eyebrow{color:rgba(158,127,69,.75);}
+
+/* BENEFITS */
+.benefits__list{border-top:1px solid var(--rule);}
+.benefit__item{display:grid;grid-template-columns:56px 1fr;gap:32px;padding:44px 0;border-bottom:1px solid var(--rule);align-items:start;}
+.benefit__num{font-family:var(--hand);font-size:2.6rem;color:var(--gold);opacity:.5;line-height:1.2;}
+.benefit__title{font-family:var(--serif);font-weight:400;font-size:1.08rem;letter-spacing:.05em;color:var(--text);margin-bottom:12px;line-height:1.65;}
+.benefit__body p{font-size:1rem;line-height:2.2;}
+
+/* TESTI */
+.testi__grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--rule);}
+.testi__item{background:var(--bg-off);padding:52px 44px;}
+.testi__item--featured{grid-column:1/-1;background:var(--bg-warm);display:grid;grid-template-columns:200px 1fr;gap:52px;align-items:start;}
+.testi__item--featured .testi__photo{width:100%;aspect-ratio:3/4;overflow:hidden;}
+.testi__item--featured .testi__photo img{width:100%;height:100%;object-fit:cover;object-position:top;}
+.testi__mark{font-family:var(--hand);font-size:3.5rem;color:var(--gold);opacity:.28;line-height:1;margin-bottom:12px;}
+.testi__author{font-family:var(--sans);font-size:11px;letter-spacing:.15em;color:var(--gold);margin-bottom:16px;display:block;}
+.testi__headline{font-family:var(--serif);font-weight:400;font-size:1.1rem;letter-spacing:.05em;line-height:1.65;color:var(--text);margin-bottom:24px;}
+.testi__body{font-size:1rem;line-height:2.2;color:var(--text-sub);}
+.testi__body strong{color:var(--text);font-weight:500;}
+
+
+/* PROFILE */
+.profile__grid{display:grid;grid-template-columns:320px 1fr;gap:80px;align-items:start;}
+.profile__image{width:100%;overflow:hidden;position:sticky;top:100px;}
+.profile__image img{width:100%;height:auto;display:block;}
+.profile__name-en{font-family:var(--hand);font-size:2.8rem;font-weight:600;letter-spacing:.04em;color:var(--text);line-height:1.15;margin-bottom:4px;display:inline-block;}
+.profile__name-ja{font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.22em;color:var(--text-mute);margin-bottom:36px;display:block;}
+.profile__tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px;}
+.profile__tag{font-family:var(--sans);font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--gold);border:1px solid rgba(158,127,69,.3);padding:6px 14px;}
+.profile__body p{font-size:1.02rem;line-height:2.3;}
+.profile__body p+p{margin-top:22px;}
+
+/* CTA */
+.cta{padding:160px 0;background:var(--bg);border-top:1px solid var(--rule);text-align:center;}
+.cta__hand{font-family:var(--sans);font-size:1.1rem;font-weight:400;letter-spacing:.15em;color:var(--gold);display:block;margin-bottom:20px;}
+.cta h2{font-weight:300;font-size:clamp(1.4rem,3.2vw,2.1rem);letter-spacing:.1em;line-height:1.85;margin-bottom:52px;}
+.cta__dates{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:12px;}
+.cta__date{padding:22px 36px;border:1px solid var(--rule);}
+.cta__date .d{font-family:var(--serif);font-weight:400;font-size:1.05rem;letter-spacing:.06em;color:var(--text);margin-bottom:5px;}
+.cta__date .t{font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.1em;color:var(--text-mute);}
+.cta__free{font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.22em;color:var(--text-mute);margin:24px 0 44px;}
+
+/* FOOTER */
+footer{padding:36px 0;background:var(--bg);border-top:1px solid var(--rule);}
+footer p{text-align:center;font-family:var(--sans);font-size:10px;font-weight:300;letter-spacing:.18em;color:var(--text-mute);opacity:.6;}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform .9s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+/* RESPONSIVE - PC */
+@media(min-width:861px){
+  p{font-size:1.25rem;line-height:2.35;}
+  h3{font-size:1.3rem;}
+  .pain__item p,
+  .recommend__item p,
+  .solution__item p,
+  .live__item p,
+  .benefit__body p,
+  .testi__body,
+  .profile__body p{font-size:1.18rem;}
+}
+
+/* RESPONSIVE - TABLET */
+@media(max-width:1024px){
+  .wrap{padding:0 40px;}
+  .wrap--mid{padding:0 40px;}
+  .wrap--slim{padding:0 40px;}
+  .profile__grid{grid-template-columns:260px 1fr;gap:60px;}
+  .testi__item--featured{grid-template-columns:160px 1fr;gap:36px;}
+}
+
+/* RESPONSIVE - MOBILE */
+@media(max-width:860px){
+  .wrap,.wrap--mid,.wrap--slim{padding:0 24px;}
+  .fv-body__inner{padding:0 24px;}
+
+  /* sections */
+  .section{padding:72px 0;}
+  .statement{padding:72px 0;}
+
+  /* grids → single column */
+  .pain__grid,
+  .solution__grid,
+  .want__grid,
+  .testi__grid{grid-template-columns:1fr;}
+
+  .testi__item--featured{
+    grid-template-columns:1fr;
+  }
+  .testi__item--featured .testi__photo{
+    aspect-ratio:4/3;
+    max-height:280px;
+  }
+
+  .live__grid,
+  .profile__grid{grid-template-columns:1fr;gap:36px;}
+
+  /* benefits */
+  .benefit__item{grid-template-columns:44px 1fr;gap:16px;}
+
+  /* profile */
+  .profile__image{position:static;max-width:280px;}
+
+  /* dates */
+  .cta__dates,.fv-body__dates{flex-direction:column;align-items:center;}
+  .fv-body__date,.cta__date{width:100%;max-width:300px;}
+
+  /* typography */
+  h2{font-size:clamp(1.4rem,5vw,2rem);}
+  h3{font-size:1.05rem;}
+  p{font-size:1rem;line-height:2.1;}
+
+  /* section headers */
+  .section__header{margin-bottom:44px;}
+
+  /* want */
+  .want__item{padding:36px 28px;}
+
+  /* testi */
+  .testi__item{padding:36px 28px;}
+
+  /* cta */
+  .cta{padding:80px 0;}
+  .cta h2{font-size:clamp(1.2rem,5vw,1.6rem);}
+  .btn{padding:16px 36px;font-size:13px;}
+
+  /* fv */
+  .fv-body{padding:52px 0 72px;}
+  .fv-body__main{font-size:1.05rem;}
+  .fv-body__date{padding:14px 28px;}
+
+  /* profile */
+  .profile__body p{font-size:1rem;}
+
+  /* recommend */
+  .recommend__item{gap:14px;}
+}
+.want__note{margin-top:44px;text-align:center;}
+@media(max-width:480px){
+  .hero__title{font-size:1.35rem;}
+  h2{font-size:1.2rem;letter-spacing:.04em;}
+  .cta h2{font-size:1.1rem;letter-spacing:.05em;}
+  .fv-body__free,.cta__free{letter-spacing:.08em;}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero__inner">
+    <div class="hero__text">
+      <span class="hero__label">クライアントを本質的に変化させる「潜在意識の読み解き」体験会</span>
+      <h1 class="hero__title">選ばれ続ける<br>コーチ・コンサルタントの<br>「共通点」</h1>
+      <div class="hero__rule"></div>
+      <p class="hero__sub">〜あなたの人生が、<br>最大級の差別化コンテンツになる〜</p>
+      <p class="hero__meta">2027年1月　オンライン開催</p>
+    </div>
+    <div class="hero__photo">
+      <img src="hero_photo.png" alt="田村ハヤト">
+    </div>
+  </div>
+</header>
+
+<!-- FV BODY -->
+<div class="fv-body reveal">
+  <div class="fv-body__inner">
+    <p class="fv-body__main">問題を解決できるコーチ・コンサルタントと、<br>リピートされ続けるコーチ・コンサルタント。<br>その分かれ目を、22年・のべ2万件の現場から話します。<br>この体験会では、あなた自身の、まだ言葉になっていない「願い」を読み解きます。</p>
+    <div class="fv-body__dates">
+      <div class="fv-body__date">
+        <div class="d">1月9日（土）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="fv-body__date">
+        <div class="d">1月12日（火）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="fv-body__date">
+        <div class="d">1月16日（土）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="fv-body__date">
+        <div class="d">1月21日（木）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="fv-body__date">
+        <div class="d">1月27日（水）</div>
+        <div class="t">9:30 — 12:00</div>
+      </div>
+    </div>
+    <p class="fv-body__free">各回同内容　／　参加費　無料　／　オンライン</p>
+    <a href="#" target="_blank" rel="noopener" class="btn">無料で申し込む</a>
+  </div>
+</div>
+
+<!-- DIVIDER -->
+<div class="section-divider"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- STATEMENT -->
+<section class="statement reveal">
+  <div class="wrap--mid">
+    <div class="statement__body">
+      <h2>選ばれ続けるコーチ・コンサルタントは、<br>どんな人だと思いますか？</h2>
+      <p>「専門知識があるから」「実績があるから」「問題を解決できるから」<br>——どれも大事な要素です。<br>でも、いま思い浮かべた答えの中に、「この人だから」という要素は入っていたでしょうか。</p>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--off"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- PAIN -->
+<section class="section section--off reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">The Wall</span>
+      <h2>「問題を解決できる」だけでは、<br>続かない。</h2>
+    </div>
+    <div class="pain__grid">
+      <div class="pain__photo">
+        <img src="client_photo.png" alt="悩むコーチ・コンサルタント">
+      </div>
+      <div>
+        <div class="pain__item"><div class="pain__check"></div><p>単発で終わってしまい、リピートにつながらない</p></div>
+        <div class="pain__item"><div class="pain__check"></div><p>「すごく良かったです」と言ってくれる。でも、気づけば連絡が途絶えている</p></div>
+        <div class="pain__item"><div class="pain__check"></div><p>感謝はされるのに、ご紹介が生まれない</p></div>
+        <div class="pain__item"><div class="pain__check"></div><p>自分の強みを聞かれても、うまく答えられない。コーチ・コンサルタントとしての自分の価値を、きちんと言葉にできていない</p></div>
+        <div class="pain__item"><div class="pain__check"></div><p>発信を頑張っているのに、反応がない・薄い</p></div>
+      </div>
+    </div>
+    <div class="pain__note">
+      <p>それは、あなたの能力が足りないからではありません。<br><strong>自分の魅力を、まだ受け取れていないだけ</strong>です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--warm"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- WANT → 選ばれる／選ばれ続ける -->
+<section class="section section--warm reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">The Difference</span>
+      <h2>選ばれる人は「能力」で選ばれ、<br>選ばれ続ける人は「価値観」で選ばれる。</h2>
+    </div>
+    <div class="want__grid">
+      <div class="want__item">
+        <span class="want__label">選ばれる</span>
+        <h3>短期の問題解決なら、人は能力と実績で相手を選ぶ。だから「選ばれる」ためには、能力を磨き、実績を発信すればいい。</h3>
+      </div>
+      <div class="want__item want__item--dark">
+        <span class="want__label">選ばれ続ける</span>
+        <h3>長く付き合う相手は、価値観で選ばれている。何を大事にして、どう生きている人なのか——それが伝わる人だけが、選ばれ続ける。</h3>
+      </div>
+    </div>
+    <div class="want__note">
+      <p>能力が要らない、という話ではありません。能力は大前提です。<br>ただ、能力だけでは、選ばれ続けることはできない。<br>そこに「価値観」が加わった人だけが、選ばれ続けています。<br>そしてその価値観は、あなた自身にも、まだ言葉になっていないかもしれません。</p>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--off"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- COMMON POINT -->
+<section class="section section--off reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">The Common Point</span>
+      <h2>選ばれ続けている人は、<br>自分の人生をコンテンツにしている。</h2>
+    </div>
+    <div class="causes__lead">
+      <p>では、価値観はどこにいちばん表れるのでしょうか。<br>あなたが乗り越えてきた、人生そのものに、です。</p>
+    </div>
+    <div class="causes__note">
+      <p>結果とは、売上や実績だけではありません。<br><strong>辛い経験を乗り越えたことも、人生の立派な「結果」です。</strong><br>その経験を昇華し、仕事の土台にできたとき——<br>あなたの人生は、誰にも真似できない最大級の差別化になります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--warm"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- SOLUTION -->
+<section class="section section--warm reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">The Tool</span>
+      <h2>そのためのツールが、<br>「潜在意識の読み解き」です。</h2>
+    </div>
+    <div class="causes__lead">
+      <p>潜在意識の読み解きとは、あなた自身の、まだ言葉になっていない「願い」や価値観を、起きてきた現実から読み解くことです。</p>
+    </div>
+    <div class="solution__grid">
+      <div class="solution__item">
+        <span class="solution__item-num">Point 01</span>
+        <div class="solution__item-title">ポジティブ思考との決定的な違い</div>
+        <p>ポジティブ思考は、マイナスをプラスに「反転」させようとします。その反動で動けなくなります。<br>でも読み解きは違う。<br>マイナスがあったからこそ、その先にプラスが生まれる——<br>そう見ることで、人は本当の意味で前に進むことができます。</p>
+      </div>
+      <div class="solution__item">
+        <span class="solution__item-num">Point 02</span>
+        <div class="solution__item-title">自分を読み解くほど、クライアントに生きる</div>
+        <p>自分の人生のマイナスが「必要・必然のタイミングで起きていた」と本当の意味で昇華できたとき——<br>これから出会うクライアントのマイナスに、あなたの体験と経験が生きるようになります。<br>自分では当たり前すぎて気づけない願いは、一人では言葉になりません。<br>だから、体験する場を用意しました。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- LIVE -->
+<section class="section section--dark reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">Live Session</span>
+      <h2>当日は、公開で読み解きます。</h2>
+    </div>
+    <div class="live__grid">
+      <div class="live__image" style="aspect-ratio:4/5;overflow:hidden;"><img src="live_photo.png" alt="田村ハヤト ライブセッション" style="width:100%;height:100%;object-fit:cover;display:block;"></div>
+      <div>
+        <div class="live__item">
+          <h3>「選ばれる」と「選ばれ続ける」の違い</h3>
+          <p>22年・のべ2万件の現場から見えてきた、選ばれ続けるコーチ・コンサルタントの共通点を解説します。</p>
+        </div>
+        <div class="live__item">
+          <h3>あなたの人生のマイナスを、その場で</h3>
+          <p>ご希望の方の「乗り越えてきた経験」「いま感じている壁」を、その場で読み解きます。<br>自分一人では辿り着けない「その視点はなかった」という転換を、目の前で体感してください。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--off"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- BENEFITS -->
+<section class="section section--off reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">What You'll Experience</span>
+      <h2>この体験会で<br>得られるもの。</h2>
+    </div>
+    <div class="benefits__list">
+      <div class="benefit__item">
+        <div class="benefit__num">1</div>
+        <div class="benefit__body">
+          <div class="benefit__title">「選ばれる」と「選ばれ続ける」の違いがわかる</div>
+          <p>能力と実績を競い続けなくても、長く選ばれ続ける人には理由があります。<br>その構造を、具体的に理解できます。</p>
+        </div>
+      </div>
+      <div class="benefit__item">
+        <div class="benefit__num">2</div>
+        <div class="benefit__body">
+          <div class="benefit__title">「自分の人生がコンテンツになる」という視点を持ち帰れる</div>
+          <p>乗り越えてきた経験が、そのまま差別化になり、強みになり、コンテンツになる——<br>その仕組みがわかります。</p>
+        </div>
+      </div>
+      <div class="benefit__item">
+        <div class="benefit__num">3</div>
+        <div class="benefit__body">
+          <div class="benefit__title">「その視点はなかった」という視座の転換を体感する</div>
+          <p>ライブ読み解きを目の前で見ることで、自分一人では辿り着けない視点があることを実感できます。</p>
+        </div>
+      </div>
+      <div class="benefit__item">
+        <div class="benefit__num">4</div>
+        <div class="benefit__body">
+          <div class="benefit__title">自分の魅力を受け取る手がかりが見つかる</div>
+          <p>実績や肩書ではない、「あなただから」と選ばれる要素がどこにあるのか。<br>その入り口が見えてきます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--warm"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- RECOMMEND -->
+<section class="section section--warm reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">For You</span>
+      <h2>こんな方におすすめです。</h2>
+    </div>
+    <div class="recommend__list">
+      <div class="recommend__item"><div class="recommend__icon">💡</div><p>「単発で終わってしまい、継続・紹介につながらない」</p></div>
+      <div class="recommend__item"><div class="recommend__icon">💡</div><p>「実績や肩書を競う発信に、疲れてしまった」</p></div>
+      <div class="recommend__item"><div class="recommend__icon">💡</div><p>「自分の強みや魅力を、うまく言葉にできない」</p></div>
+      <div class="recommend__item"><div class="recommend__icon">💡</div><p>「これまで乗り越えてきた経験を、仕事に生かしたい」</p></div>
+      <div class="recommend__item"><div class="recommend__icon">💡</div><p>「売り込みではなく、長く続くクライアントとの関係を作りたい」</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--warm"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- VOICES -->
+<section class="section section--warm reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">Voices</span>
+      <h2>受講生の声</h2>
+    </div>
+    <div class="testi__grid">
+      <!-- 吉久さん featured -->
+      <div class="testi__item testi__item--featured">
+        <div class="testi__photo">
+          <img src="yoshihisa.jpg" alt="受講生 吉久さん">
+        </div>
+        <div>
+          <div class="testi__mark">"</div>
+          <span class="testi__author">元会社員 → ライフコーチ（Life-Lab代表）</span>
+          <div class="testi__headline">「周りのコーチと、言ってることが全然違う」とクライアントに言われるようになりました。</div>
+          <p class="testi__body">以前は、セッションで何を提案すればいいのか迷うことが多かった。学んできたことはたくさんあるのに、どれが正しいのか確信が持てなかった。<br><br>
+          潜在意識の読み解きを学んでから、クライアントの問題の本質を掴むまでの<strong>速度と角度が明らかに変わりました</strong>。<br><br>
+          「いろんなところで同じような話を聞いてきたけど、ここでは全然違うことを言われる。しかもそれが納得できる」<br><br>
+          そう言っていただけるようになり、初対面の方でもすぐに信頼していただけて、自然とお申し込みにつながるようになりました。<br><br>
+          新しいスキルを覚えるというより、<strong>自分がこれまで歩んできた人生そのものが、セッションの材料になっていく感覚</strong>です。</p>
+        </div>
+      </div>
+      <!-- 50代女性四柱推命鑑定士 -->
+      <div class="testi__item">
+        <div class="testi__mark">"</div>
+        <span class="testi__author">50代・女性・四柱推命鑑定士</span>
+        <div class="testi__headline">「役に立ちたい、という気持ちが、四柱推命鑑定の仕事に私を導いていたんだと気づきました。」</div>
+        <p class="testi__body">ずっと「役に立ちたい」という気持ちをネガティブに捉えていました。でも読み解きを通じて——その気持ちがあったからこそ、<strong>四柱推命鑑定という仕事に辿り着いたんだと、はじめて腑に落ちました</strong>。<br><br>
+        マイナスだと思っていたものが、自分の仕事と人生の土台だった。そう気づいた時、自然と感謝が湧いてきました。</p>
+      </div>
+      <!-- 30代男性コーチ -->
+      <div class="testi__item">
+        <div class="testi__mark">"</div>
+        <span class="testi__author">30代・男性・コーチ</span>
+        <div class="testi__headline">「ただのプラス思考ではなく、その人の可能性から読み解く——まったく新しい視点でした。」</div>
+        <p class="testi__body">ハヤトさんの読み解きを学んで、衝撃と驚きと新しい発見の連続でした。コーチングする上でも、今までは感覚的にアドバイスしてきたのが、<strong>ひとつ軸ができてクライアントに提供できるようになってきた</strong>と感じています。<br><br>
+        自分に起きることを「これが願いが叶っているとしたら」と捉え直すと、ネガティブに感じていたことも前向きに受け取れるようになってきた。<strong>深く落ち込むことが、減ってきました。</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider section-divider--off"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- PROFILE -->
+<section class="section section--off reveal">
+  <div class="wrap--mid">
+    <div class="section__header">
+      <span class="eyebrow">Speaker</span>
+      <h2>講師プロフィール</h2>
+    </div>
+    <div class="profile__grid">
+      <div>
+        <div class="profile__image">
+          <img src="hayato_profile.png" alt="田村ハヤト">
+        </div>
+      </div>
+      <div>
+        <span class="profile__name-en">Hayato Tamura</span>
+        <span class="profile__name-ja">田村　ハヤト</span>
+        <div class="profile__tags">
+          <span class="profile__tag">相談実績 2万件超</span>
+          <span class="profile__tag">コーチ・コンサル歴 22年</span>
+          <span class="profile__tag">毎月約30名を支援</span>
+          <span class="profile__tag">4児の父</span>
+        </div>
+        <div class="profile__body">
+          <p>21歳でコーチングを始めて以来、人生の半分以上を「人の相談に乗ること」に使ってきました。現在は法人・個人あわせて毎月約30名のクライアントを支援しています。その9割が3年以上のお付き合いで、最も長いクライアントは15年になります。広告はほとんど使わず、紹介と口コミだけで22年続いてきました。</p>
+          <p>兄の死、離婚——自身の人生に起きたマイナスを読み解き、昇華し、仕事の土台に変えてきました。</p>
+          <p>その体験と、のべ2万件の現場から体系化した「潜在意識の読み解き」を軸に、自分の人生を生きるコーチ・コンサルタントを支援しています。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="section-divider"><div class="wrap"><div class="divider"><div class="divider__line"></div><div class="divider__diamond"></div><div class="divider__line"></div></div></div></div>
+
+<!-- CTA -->
+<section class="cta reveal">
+  <div class="wrap--slim">
+    <span class="cta__hand">本気で、人の変化に向き合ってきた方へ</span>
+    <h2 style="white-space:pre-line;">もっと本質から人を支援したい。
+人生に力を与える関わりがしたい。
+
+そう思っているなら——
+この時間は、ひとつの転機になるかもしれません。</h2>
+    <div class="cta__dates">
+      <div class="cta__date">
+        <div class="d">1月9日（土）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="cta__date">
+        <div class="d">1月12日（火）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="cta__date">
+        <div class="d">1月16日（土）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="cta__date">
+        <div class="d">1月21日（木）</div>
+        <div class="t">13:00 — 15:30</div>
+      </div>
+      <div class="cta__date">
+        <div class="d">1月27日（水）</div>
+        <div class="t">9:30 — 12:00</div>
+      </div>
+    </div>
+    <p class="cta__free">各回同内容　／　参加費　無料　／　オンライン</p>
+    <a href="#" target="_blank" rel="noopener" class="btn">無料で申し込む</a>
+  </div>
+</section>
+
+<footer>
+  <p style="margin-bottom:12px;"><a href="https://link-privacy.hp.peraichi.com/" target="_blank" rel="noopener" style="font-family:var(--sans);font-size:12px;font-weight:300;letter-spacing:.15em;color:var(--text-mute);text-decoration:underline;text-underline-offset:3px;">特商法 / プライバシーポリシー</a></p>
+  <p>© 2026 Taisetsu Co., Ltd. All rights reserved.</p>
+</footer>
+
+<script>
+const els=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:0.07});
+els.forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
